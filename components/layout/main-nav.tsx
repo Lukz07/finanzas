@@ -28,7 +28,7 @@ const navItems: NavItem[] = [
     icon: Calculator,
   },
   {
-    title: "Heatmaps de Acciones",
+    title: "Stocks Heatmap",
     href: "/tools/stocks-heatmap",
     icon: TrendingUp,
   },
@@ -53,11 +53,13 @@ export function MainNav() {
 
   return (
     <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-      <div className="mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 2xl:px-16 flex h-14 items-center max-w-[2000px]">
-        <Link href="/" className="mr-4 flex items-center space-x-2">
-          <h1 className="text-lg font-semibold tracking-tight md:text-xl">Finanzas</h1>
+      <div className="mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 2xl:px-14 flex h-14 items-center justify-between max-w-[2000px]">
+        <Link href="/" className=" flex items-center ">
+          <h1 className="text-lg font-semibold tracking-tight md:text-xl">DevFinanciero</h1>
         </Link>
-
+        <ThemeToggle />
+      </div>
+      <div className="mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 2xl:px-12 flex h-12 items-center max-w-[2000px] border-t border-b border-finance-gray-200 dark:border-finance-gray-300">
         {/* Navegación para pantallas medianas y grandes */}
         <nav className="hidden md:flex md:flex-1 md:items-center md:gap-6">
           {navItems.map((item) => (
@@ -65,13 +67,12 @@ export function MainNav() {
               key={item.href}
               href={item.href}
               className={cn(
-                "flex items-center rounded-md px-3 py-2 text-sm font-medium transition-colors hover:bg-accent relative",
+                "flex items-center rounded-md px-3 py-2 text-sm font-light transition-colors hover:bg-accent relative",
                 pathname === item.href
                   ? "bg-accent text-accent-foreground"
                   : "text-muted-foreground hover:text-foreground"
               )}
-            >
-              <item.icon className="mr-2 h-4 w-4" />
+            > 
               {item.title}
               {item.href === '/analysis' && hasNewAnalysis && (
                 <span className="absolute -top-1 -right-1 h-2 w-2 rounded-full bg-finance-green-500 animate-pulse" />
@@ -81,7 +82,7 @@ export function MainNav() {
         </nav>
 
         <div className="flex items-center gap-4 ml-auto">
-          <ThemeToggle />
+          
           
           {/* Menú móvil */}
           <Sheet open={isOpen} onOpenChange={setIsOpen}>
