@@ -10,9 +10,9 @@ export default function StocksHeatmapPage() {
   return (
     <>
       <Head>
-        <title>Heatmaps de Acciones - Finanzas</title>
+        <title>Heatmap de Acciones - Finanzas</title>
         <meta name="description" content="Visualiza el rendimiento de los mercados bursátiles con heatmaps interactivos para S&P Merval y S&P 500." />
-        <meta name="keywords" content="heatmap, S&P Merval, S&P 500, acciones, finanzas, mercado bursátil" />
+        <meta name="keywords" content="heatmap, S&P Merval, S&P 500, acciones, finanzas, mercado bursátil, stocks" />
         <meta name="robots" content="index, follow" />
         <link rel="canonical" href={`${process.env.NEXT_PUBLIC_BASE_URL}/tools/stocks-heatmap`} />
       </Head>

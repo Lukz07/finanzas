@@ -42,7 +42,13 @@ export const metadata: Metadata = {
     'dólar blue argentina', 
     'bolsa valores buenos aires', 
     'plazo fijo argentina', 
-    'fondos comunes inversión'
+    'fondos comunes inversión',
+    'heatmap acciones argentina',
+    'stocks heatmap argentina',
+    'heatmap acciones estados unidos',
+    'stocks heatmap estados unidos',
+    'noticias merval',
+    'noticias s&p 500',
   ],
   authors: [{ name: 'Finanzas Team' }],
   creator: 'Finanzas Team',
@@ -147,7 +153,7 @@ export default function RootLayout({
             <Script id="vercel-analytics-events" strategy="afterInteractive" src="https://va.vercel-scripts.com/v1/script.js" />
           )}
         </head>
-        <body className={`${inter.className} bg-animated-gradient min-h-screen overflow-auto`}>
+        <body className={`${inter.className} min-h-screen overflow-auto`}>
           <ThemeProvider>
             <div className="min-h-screen w-full overflow-visible relative flex flex-col">
               <MainNav />
